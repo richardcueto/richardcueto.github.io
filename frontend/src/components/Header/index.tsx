@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import ThemeToggler from "./ThemeToggler";
 import menuData from "./menuData";
-import "../../style.css"
+
 const Header = () => {
   // Navbar toggle
   const [navbarOpen, setNavbarOpen] = useState(false);
@@ -54,14 +54,14 @@ const Header = () => {
                 } `}
               >
                 <img
-                  src="/images/logo/logo-2.svg"
+                  src="/images/logo/logrichard-claro.svg"
                   alt="logo"
                   width={140}
                   height={30}
                   className="w-full dark:hidden"
                 />
                 <img
-                  src="/images/logo/logo.svg"
+                  src="/images/logo/logrichard-oscuro.svg"
                   alt="logo"
                   width={140}
                   height={30}

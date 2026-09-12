@@ -71,7 +71,7 @@ const menuData: Menu[] = [
         title: "constancias",
         path: "/constancias",
         newTab: false,
-      },
+      }
     ],
   },
 ];

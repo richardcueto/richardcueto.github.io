@@ -141,6 +141,14 @@
   .card {
     @apply bg-red-500 grid place-content-center rounded-lg text-white border-2 border-red-600 text-4xl;
   }
+
+  .btn_editar_update{
+    @apply w-full bg-green-400 border-2 rounded-lg
+  }
+
+  .btn_eliminar{
+    @apply w-full bg-red-400 border-2 rounded-lg
+  }
 }
 
 @utility header{
@@ -148,4 +156,5 @@
   padding: 1rem;
   width: 100%;
 }
+
 

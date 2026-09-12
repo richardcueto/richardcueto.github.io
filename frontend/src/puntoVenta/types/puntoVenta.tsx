@@ -1,3 +1,9 @@
+type Rol = {
+  idrol?: number;
+  descripcion: string;
+  fecharegistro?: string;
+};
+
 export type Usuarios = {
   idusuario?: number | undefined;
   documento: string;
@@ -9,9 +15,11 @@ export type Usuarios = {
   fecharegistro: string;
 };
 
-type Rol = {
-  idrol?: number;
+export type Categoria = {
+  idcategoria?: number | undefined;
   descripcion: string;
-  fecharegistro?: string;
+  estado: number;
+  fecharegistro: string;
 };
+
 

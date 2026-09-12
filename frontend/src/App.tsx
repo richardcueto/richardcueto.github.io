@@ -19,8 +19,7 @@ import BlogDetail from "./pages/blog-details/page";
 import FastApi from './pages/fastAPI/page';
 import HTML from './pages/Etiquetas HTML/page'
 import VentasWhatsapp from './pages/ventasWhatsap/page'
-import PuntoVenta from './pages/puntoVenta/page'
-import Ecommerce from './pages/ecommerce/page';
+import PuntoVenta from './pages/puntoVenta/page';
 import Constancias from './pages/constancias/page';
 import Prueba from './pages/pruebas/page';
 
@@ -56,8 +55,7 @@ function App() {
         <Route path='/fastapi' element={<FastApi />}/>
         <Route path='/html' element={<HTML />}/>
         <Route path='/ventasWhatsapp' element={<VentasWhatsapp />}/>
-        <Route path='/puntoVenta' element={<PuntoVenta />}/>
-        <Route path='/ecommerce/*' element={<Ecommerce />}/>
+        <Route path='/puntoVenta/*' element={<PuntoVenta />}/>
         <Route path='/constancias' element={<Constancias />}/>
         <Route path='/prueba' element={<Prueba />}/>
 
