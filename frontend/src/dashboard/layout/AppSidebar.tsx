@@ -33,60 +33,44 @@ const SafeIcon = ({ icon }: { icon: React.ReactNode }) => {
 
 const navItems: NavItem[] = [
   {
-    icon: <GridIcon />,
-    name: "Dashboard",
-    subItems: [{ name: "Ecommerce", path: "/dashboard", pro: false }],
-  },
-  {
-    icon: <CalenderIcon />,
-    name: "Calendar",
-    path: "/dashboard/calendar",
-  },
-  {
-    icon: <UserCircleIcon />,
-    name: "User Profile",
-    path: "/dashboard/profile",
-  },
-  {
-    name: "Forms",
+    name: "Hidraulica",
     icon: <ListIcon />,
-    subItems: [{ name: "Form Elements", path: "/dashboard/form-elements", pro: false }],
+    subItems: [
+      { name: "Cálculo hidraulico", path: "/dashboard/diseño_hidraulico", pro: false },
+      { name: "Cálculo estructural", path: "/dashboard/diseño_hidraulico_estructural", pro: false }
+    ],
   },
   {
-    name: "Tables",
+    name: "Concreto Armado",
     icon: <TableIcon />,
-    subItems: [{ name: "Basic Tables", path: "/dashboard/basic-tables", pro: false }],
+    subItems: [{ name: "concreto", path: "/dashboard/concreto", pro: false }],
   },
+
   {
-    name: "Pages",
+    name: "Cimentaciones",
     icon: <PageIcon />,
     subItems: [
-      { name: "Blank Page", path: "/dashboard/blank", pro: false },
-      { name: "Blog", path: "/dashboard/blog", pro: false },
-      { name: "404 Error", path: "/dashboard/error-404", pro: false },
+      { name: "cimentaciones", path: "/dashboard/cimentaciones", pro: false },
+    ],
+  },
+
+  {
+    name: "Analisis estructural",
+    icon: <PageIcon />,
+    subItems: [
+      { name: "analisis", path: "/dashboard/analisis", pro: false },
     ],
   },
 ];
 
 const othersItems: NavItem[] = [
   {
-    icon: <PieChartIcon />,
-    name: "Charts",
-    subItems: [
-      { name: "Line Chart", path: "/dashboard/line-chart", pro: false },
-      { name: "Bar Chart", path: "/dashboard/bar-chart", pro: false },
-    ],
-  },
-  {
     icon: <BoxCubeIcon />,
-    name: "UI Elements",
+    name: "Blog",
     subItems: [
-      { name: "Alerts", path: "/dashboard/alerts", pro: false },
-      { name: "Avatar", path: "/dashboard/avatars", pro: false },
-      { name: "Badge", path: "/dashboard/badge", pro: false },
-      { name: "Buttons", path: "/dashboard/buttons", pro: false },
-      { name: "Images", path: "/dashboard/images", pro: false },
-      { name: "Videos", path: "/dashboard/videos", pro: false },
+      { name: "Blank Page", path: "/dashboard/blank", pro: false },
+      { name: "Blog", path: "/dashboard/blog", pro: false },
+      { name: "404 Error", path: "/dashboard/error-404", pro: false },
     ],
   },
 ];

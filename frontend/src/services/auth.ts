@@ -38,7 +38,7 @@ export async function signIn(
 
 export async function role(id : string){
 
-  const { data, error } = await supabase.from("Profiles")
+  const { data, error } = await supabase.from("profiles")
     .select("role")
     .eq("id", id)
     .maybeSingle(); // Devolverá null si no existe, sin romper la app
