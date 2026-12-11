@@ -61,6 +61,14 @@ const navItems: NavItem[] = [
       { name: "analisis", path: "/dashboard/analisis", pro: false },
     ],
   },
+
+  {
+    name: "Whatsapp manager",
+    icon: <PageIcon />,
+    subItems: [
+      { name: "whatsapp manager", path: "/dashboard/whatsapp manager", pro: false },
+    ],
+  }
 ];
 
 const othersItems: NavItem[] = [

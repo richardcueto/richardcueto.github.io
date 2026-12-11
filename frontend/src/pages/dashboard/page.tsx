@@ -10,6 +10,9 @@ import Cimentaciones from "../../dashboard/pages/Cimentaciones/cimentaciones";
 
 import Analisis_estructural from "../../dashboard/pages/Analisis_estructural/analisis";
 
+import Whatsapp_manager from "../../dashboard/pages/Whatsapp_manager/whatsapp_manager";
+
+
 import AppLayout from "../../dashboard/layout/AppLayout";
 import { ScrollToTop } from "../../dashboard/components/common/ScrollToTop";
 import Home from "../../dashboard/pages/Dashboard/Home";
@@ -36,6 +39,9 @@ const Dashboard = () => {
 
           {/* Analisis estructural */}
           <Route path="analisis" element={<Analisis_estructural />} />
+
+          {/* Whatsapp manager */}
+          <Route path="whatsapp manager" element={<Whatsapp_manager />} />
 
           {/* Blog */} 
           <Route path="blog" element={<Blog />} />
