@@ -15,6 +15,7 @@ function normalizePhone(value) {
   if (s.endsWith(".0")) s = s.slice(0, -2);
   return s;
 }
+
 function interpolate(template, contact) {
   return String(template || "").replace(/\{nombre\}/gi, contact.name || "")
     .replace(/\{telefono\}/gi, contact.phone || "");
