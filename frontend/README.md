@@ -4,6 +4,12 @@
 - Node v20.17.0
 - Npm V10.8.2
 
+
+
+
+
+sube de una vez
+
 ## instalar typescript localmente en proyecto
 
 - instalar typescript: npm install typescript --save-dev
